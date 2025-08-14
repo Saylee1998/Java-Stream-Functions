@@ -1,4 +1,4 @@
-// Given an arrya of strings, find the length of the longest string
+// Given an array of strings, find the length of the longest string
 
 import java.util.Arrays;
 
